@@ -13,7 +13,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Isaac Goodluck Obike | Portfolio",
+  title: "Isaac Goodluck Obike",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
