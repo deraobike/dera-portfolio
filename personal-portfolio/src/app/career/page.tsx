@@ -100,7 +100,7 @@ export default function CareerPage() {
 
           <div className="space-y-5 text-base md:text-lg leading-8 text-[var(--muted)]">
             <p>
-              Isaac Goodluck Obike first gained hands-on experience with a computer around 2013. A years later, he was making music; hardcore rap before starting in the church choir in 2015, The following year, Goodluck won the Young Star of the Year Award at the Xega Awards. From 2018-2021, he put released his first EP and worked as a song-writer and producer to artists like Shorae, Zichy, Victony, Stonia and Kayode before moving into acting later in 2021 and appearing in the popular teen series Best Friends in the World.
+              Isaac Goodluck Obike first gained hands-on experience with a computer around 2013. A few years later, he was making music; hardcore rap before starting in the church choir in 2015 and moving into professional studio music. The following year, Goodluck won the Young Star of the Year Award at the Xega Awards. From 2018-2021, he put released his first EP and worked as a song-writer and producer to artists like Shorae, Zichy, Victony, Stonia and Kayode before moving into acting later in 2021 and appearing in the popular teen series Best Friends in the World.
             </p>
 
             <p>
