@@ -14,6 +14,15 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   title: "Isaac Goodluck Obike",
+  openGraph: {
+    title: "Isaac Goodluck Obike",
+    images: [],
+  },
+  twitter: {
+    card: "summary",
+    title: "Isaac Goodluck Obike",
+    images: [],
+  },
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
